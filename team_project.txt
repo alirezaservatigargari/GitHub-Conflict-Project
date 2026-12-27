@@ -3,3 +3,4 @@ Version 1.0
 Feature B implemented
 Main branch documentation updated
 Team workflow documentation updated
+Project coordination note added
