@@ -1,0 +1,22 @@
+GITHUB PUBLICATION AND VERIFICATION
+
+Repository:
+https://github.com/alirezaservatigargari/GitHub-Conflict-Project
+
+The repository has already been created and published.
+
+Published branches:
+- main
+- feature-a
+- feature-rebase
+
+Verification commands:
+
+git remote -v
+git branch -vv
+git log --oneline --graph --decorate --all
+git log --merges --oneline
+git status
+cat team_project.txt
+
+Screenshots and supporting records are available in the scr directory.

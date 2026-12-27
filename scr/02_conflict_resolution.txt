@@ -1,0 +1,6 @@
+Merge conflict was triggered while merging main into feature-a. Both features were retained.
+Resolved feature-a file:
+Team Project
+Version 1.0
+Feature A implemented
+Feature B implemented

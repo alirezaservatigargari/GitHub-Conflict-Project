@@ -1,0 +1,12 @@
+
+Rebase result (feature-rebase):
+* bbf4304 (HEAD -> feature-rebase) Add project coordination note
+* 3329838 (main) Update main branch documentation
+| *   88f985a (feature-a) Resolve feature conflict keeping both changes
+| |\  
+| |/  
+|/|   
+* | 040d34b Implement feature B on main
+| * 7825813 Implement feature A
+|/  
+* 2f4762e Initial team project setup
